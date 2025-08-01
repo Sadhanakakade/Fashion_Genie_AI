@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { User, LogOut, Settings, ChevronDown } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import logo from '../assets/Logo.jpg';
 
 const Navbar: React.FC = () => {
   const { user, isAuthenticated, logout } = useAuth();
@@ -37,9 +38,11 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-to-r from-purple-300 to-pink-300 rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-sm">FG</span>
-            </div>
+            <img 
+              src={logo} 
+              alt="FashionGenie Logo" 
+              className="w-12 h-12 object-contain rounded-full border-2 border-black"
+            />
             <span className="text-xl font-bold text-gray-800">Fashion Genie AI</span>
           </div>
 

@@ -1,12 +1,14 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth, connectAuthEmulator } from 'firebase/auth';
 import { getAnalytics } from 'firebase/analytics';
+import { getStorage } from 'firebase/storage';
+import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
   apiKey: "AIzaSyBBCfSyjpYTSDWv5r1NDYiXtfR30RYqFyE",
   authDomain: "fashion-genie-6b14e.firebaseapp.com",
   projectId: "fashion-genie-6b14e",
-  storageBucket: "fashion-genie-6b14e.firebasestorage.app",
+  storageBucket: "fashion-genie-6b14e.appspot.com",
   messagingSenderId: "869852962368",
   appId: "1:869852962368:web:26aeac02c44bd28c1889a5",
   measurementId: "G-X1RTZ5ZZRH"
@@ -33,5 +35,8 @@ export const checkFirebaseConnection = async () => {
     return false;
   }
 };
+
+export const storage = getStorage(app);
+export const db = getFirestore(app);
 
 export default app; 

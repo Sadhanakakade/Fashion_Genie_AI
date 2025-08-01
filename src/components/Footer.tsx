@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Instagram, Twitter, Linkedin } from 'lucide-react';
+import logo from '../assets/Logo.jpg';
 
 const Footer: React.FC = () => {
   return (
@@ -10,9 +11,11 @@ const Footer: React.FC = () => {
           {/* Logo and description */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-r from-purple-300 to-pink-300 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-sm">FG</span>
-              </div>
+              <img 
+                src={logo} 
+                alt="FashionGenie Logo" 
+                className="w-12 h-12 object-contain rounded-full border-2 border-black"
+              />
               <span className="text-xl font-bold text-gray-800">Fashion Genie AI</span>
             </div>
             <p className="text-gray-600 text-sm leading-relaxed">

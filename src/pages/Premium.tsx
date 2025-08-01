@@ -13,9 +13,7 @@ const Premium: React.FC = () => {
       features: [
         "Faster response",
         "Better generation",
-        "7 outfits per session",
-        "Basic styling",
-        "Email support"
+        "7 outfits"
       ],
       gradient: "from-purple-400 to-pink-400",
       popular: false
@@ -26,11 +24,7 @@ const Premium: React.FC = () => {
       duration: "3 months",
       features: [
         "Tailored by body shape",
-        "12-15 outfits per session",
-        "Advanced AI styling",
-        "Priority support",
-        "Seasonal recommendations",
-        "Virtual try-on"
+        "12–15 outfits"
       ],
       gradient: "from-pink-400 to-orange-400",
       popular: true
@@ -41,11 +35,8 @@ const Premium: React.FC = () => {
       duration: "6 months",
       features: [
         "Tailored to body shape + complexion",
-        "All premium features",
-        "12-15 outfits per session",
-        "Makeup recommendations",
-        "Personal stylist chat",
-        "Early access to new features"
+        "All features",
+        "12–15 outfits"
       ],
       gradient: "from-orange-400 to-yellow-400",
       popular: false
@@ -64,8 +55,7 @@ const Premium: React.FC = () => {
             </h1>
           </div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Unlock better styling, faster results, and advanced outfit generation. 
-            Take your fashion journey to the next level.
+            Unlock better styling, faster results, and advanced outfit generation.
           </p>
         </div>
 
@@ -104,7 +94,7 @@ const Premium: React.FC = () => {
                 <div className={`w-20 h-20 bg-gradient-to-r ${plan.gradient} rounded-full flex items-center justify-center mx-auto mb-4`}>
                   <Sparkles className="w-10 h-10 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">{plan.name}</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">🗓 {plan.name}</h3>
                 <div className="text-4xl font-bold text-gray-900 mb-2">{plan.price}</div>
                 <p className="text-gray-600">per {plan.duration}</p>
               </div>

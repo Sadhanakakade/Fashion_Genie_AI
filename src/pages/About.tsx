@@ -5,27 +5,27 @@ const About: React.FC = () => {
   const founders = [
     {
       name: "Mayank Jangir",
-      role: "Founder & Product Lead",
+      role: "Co-Founder & Product Lead",
       description: "Visionary leader with expertise in product strategy and user experience design.",
       gradient: "from-purple-400 to-pink-400"
     },
     {
+      name: "Sadhana Kakade",
+      role: "Co-Founder & Technology Lead",
+      description: "Technical expert driving innovation and ensuring robust technology infrastructure.",
+      gradient: "from-yellow-400 to-green-400"
+    },
+    {
       name: "Purwanshi Mishra",
-      role: "AI Stylist Lead",
-      description: "AI specialist focused on developing personalized styling algorithms and machine learning models.",
+      role: "Co-Founder & Marketing Lead",
+      description: "Marketing strategist focused on brand development and user acquisition.",
       gradient: "from-pink-400 to-orange-400"
     },
     {
       name: "Rahul Prajapat",
-      role: "Cloud Architect",
-      description: "Technical architect ensuring scalable and reliable infrastructure for our AI platform.",
+      role: "Co-Founder & Frontend-Backend Developer",
+      description: "Full-stack developer crafting seamless user experiences and robust backend systems.",
       gradient: "from-orange-400 to-yellow-400"
-    },
-    {
-      name: "Sadhna Kakade",
-      role: "Frontend & Design",
-      description: "Creative designer and developer crafting beautiful, intuitive user interfaces.",
-      gradient: "from-yellow-400 to-green-400"
     }
   ];
 
